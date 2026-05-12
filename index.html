@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive news homepage layout built for the Frontend Mentor challenge.">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+  <title>Frontend Mentor | News homepage</title>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo-link" href="#" aria-label="News homepage">
+      <img class="logo" src="./assets/images/logo.svg" alt="" width="65" height="40">
+    </a>
+
+    <button class="menu-button menu-button-open" type="button" aria-controls="primary-navigation" aria-expanded="false">
+      <span class="sr-only">Open menu</span>
+      <img src="./assets/images/icon-menu.svg" alt="" width="40" height="17">
+    </button>
+
+    <div class="menu-overlay" data-menu-overlay hidden></div>
+
+    <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-menu-panel>
+      <button class="menu-button menu-button-close" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="sr-only">Close menu</span>
+        <img src="./assets/images/icon-menu-close.svg" alt="" width="32" height="31">
+      </button>
+
+      <ul class="nav-list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#new">New</a></li>
+        <li><a href="#popular">Popular</a></li>
+        <li><a href="#trending">Trending</a></li>
+        <li><a href="#categories">Categories</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-grid" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture>
+        <source media="(min-width: 48rem)" srcset="./assets/images/image-web-3-desktop.jpg">
+        <img class="hero-image" src="./assets/images/image-web-3-mobile.jpg" alt="Bright geometric blocks and pieces representing Web 3.0 concepts">
+      </picture>
+
+      <div class="hero-content">
+        <h1 id="hero-title">The Bright Future of Web 3.0?</h1>
+        <div class="hero-summary">
+          <p>We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of the people. But is it really fulfilling its promise?</p>
+          <a class="button-link" href="#read-more">Read more</a>
+        </div>
+      </div>
+    </section>
+
+    <aside class="new-panel" id="new" aria-labelledby="new-title">
+      <h2 id="new-title">New</h2>
+
+      <article class="new-article">
+        <h3><a href="#hydrogen-vs-electric-cars">Hydrogen VS Electric Cars</a></h3>
+        <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      </article>
+
+      <article class="new-article">
+        <h3><a href="#downsides-of-ai-artistry">The Downsides of AI Artistry</a></h3>
+        <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      </article>
+
+      <article class="new-article">
+        <h3><a href="#vc-funding">Is VC Funding Drying Up?</a></h3>
+        <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+      </article>
+    </aside>
+
+    <section class="popular-list" id="popular" aria-label="Popular articles">
+      <article class="popular-card">
+        <img src="./assets/images/image-retro-pcs.jpg" alt="Retro personal computer with vivid lighting">
+        <div>
+          <span aria-hidden="true">01</span>
+          <h2><a href="#retro-pcs">Reviving Retro PCs</a></h2>
+          <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </article>
+
+      <article class="popular-card">
+        <img src="./assets/images/image-top-laptops.jpg" alt="Close-up of a backlit laptop keyboard">
+        <div>
+          <span aria-hidden="true">02</span>
+          <h2><a href="#top-laptops">Top 10 Laptops of 2022</a></h2>
+          <p>Our best picks for various needs and budgets.</p>
+        </div>
+      </article>
+
+      <article class="popular-card" id="trending">
+        <img src="./assets/images/image-gaming-growth.jpg" alt="A game controller floating above a hand">
+        <div>
+          <span aria-hidden="true">03</span>
+          <h2><a href="#gaming-growth">The Growth of Gaming</a></h2>
+          <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
